@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">A. B. M. Mahmudul Hasan's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 47, Total Commits  : 12093, Total PRs: 1164, Total Issues: 63, Contributed to (last year): 39</desc>
+        <desc id="descId">Total Stars Earned: 47, Total Commits  : 12104, Total PRs: 1165, Total Issues: 63, Contributed to (last year): 39</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 54.751346448829445;
+        stroke-dashoffset: 54.75127353623338;
       }
     }
   
